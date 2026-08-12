@@ -1,0 +1,3 @@
+Things I need better understanding in.
+
+1. Callback functions
